@@ -1,0 +1,6 @@
+E:\Projects\Work\Kesco.App.Web.V4.Inventory\Kesco.Lib.Log\bin\Debug\Log.dll
+E:\Projects\Work\Kesco.App.Web.V4.Inventory\Kesco.Lib.Log\bin\Debug\Log.pdb
+E:\Projects\Work\Kesco.App.Web.V4.Inventory\Kesco.Lib.Log\obj\Debug\Kesco.Lib.Log.csproj.AssemblyReference.cache
+E:\Projects\Work\Kesco.App.Web.V4.Inventory\Kesco.Lib.Log\obj\Debug\Kesco.Lib.Log.csproj.CoreCompileInputs.cache
+E:\Projects\Work\Kesco.App.Web.V4.Inventory\Kesco.Lib.Log\obj\Debug\Log.dll
+E:\Projects\Work\Kesco.App.Web.V4.Inventory\Kesco.Lib.Log\obj\Debug\Log.pdb
